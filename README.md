@@ -5,6 +5,7 @@ Aplicación web full-stack donde cualquier persona puede escribir su carta navid
 Diseñada y endurecida para producción en **Google Cloud Run** con foco en seguridad, privacidad (minimización de datos) y control de costos.
 
 > **Demo en vivo:** https://correspondencia-santa-687537791368.us-central1.run.app
+> **Capturas:** <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c8dca8fb-ebbf-4059-93ee-365ab6d69afc" />
 
 ---
 
