@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" fill="none">
+  <rect x="4" y="4" width="112" height="132" rx="6" fill="#F2E4C6" stroke="#C89B2B" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <rect x="11" y="11" width="98" height="118" rx="3" fill="#6B1212" stroke="#C89B2B" stroke-width="1.2"/>
+  <circle cx="60" cy="54" r="24" fill="#F5DF9E" fill-opacity="0.14"/>
+  <path d="M60 26L42 54H51L37 76H83L69 54H78L60 26Z" fill="#113B23" stroke="#F5DF9E" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="56" y="76" width="8" height="10" fill="#C89B2B"/>
+  <circle cx="60" cy="23" r="3.8" fill="#F5DF9E"/>
+  <text x="60" y="103" text-anchor="middle" fill="#FFFDF7" font-family="Georgia, serif" font-size="10" font-weight="bold" letter-spacing="1.2">POLO NORTE</text>
+  <text x="60" y="117" text-anchor="middle" fill="#F5DF9E" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1">SELLO REAL</text>
+</svg>

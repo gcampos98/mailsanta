@@ -1,0 +1,32 @@
+# Dependencias
+/node_modules
+/.pnp
+.pnp.js
+
+# Pruebas
+/coverage
+
+# Producción y caché de Next.js
+/.next/
+/out/
+/build
+
+# Variables de entorno locales y secretos
+.env
+.env*
+!.env.example
+
+# Misceláneos
+.DS_Store
+Thumbs.db
+*.pem
+
+# Logs de gestores de paquetes
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Plataforma y TypeScript
+.vercel
+*.tsbuildinfo

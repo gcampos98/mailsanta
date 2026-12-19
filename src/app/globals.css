@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+/* Fondo de papel de carta antiguo con pátina en bordes y trama verjurada */
+body {
+  background-color: #efe0c0;
+  background-image:
+    radial-gradient(
+      ellipse at 50% 42%,
+      rgba(252, 246, 232, 0.78) 0%,
+      rgba(240, 224, 191, 0.55) 62%,
+      rgba(196, 162, 107, 0.48) 100%
+    ),
+    radial-gradient(circle at 14% 16%, rgba(107, 18, 18, 0.06) 0%, transparent 42%),
+    radial-gradient(circle at 86% 82%, rgba(17, 59, 35, 0.06) 0%, transparent 45%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(122, 85, 11, 0.03) 0px,
+      rgba(122, 85, 11, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(122, 85, 11, 0.016) 0px,
+      rgba(122, 85, 11, 0.016) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+  background-attachment: fixed;
+  color: #23170f;
+  min-height: 100vh;
+}
+
+/* Tarjeta estilo pliego de carta antiguo con filete interior dorado */
+.antique-card {
+  background-color: #fbf5e6;
+  background-image: radial-gradient(
+    ellipse at center,
+    rgba(255, 253, 247, 0.65) 0%,
+    rgba(242, 228, 198, 0.45) 100%
+  );
+  box-shadow:
+    0 16px 38px -12px rgba(74, 48, 16, 0.24),
+    0 4px 12px -3px rgba(107, 18, 18, 0.1),
+    inset 0 0 0 1px rgba(200, 155, 43, 0.28);
+}
+
+/* Marco clásico de correo aéreo en rojo oscuro, dorado y verde pino */
+.airmail-frame {
+  background: repeating-linear-gradient(
+    -45deg,
+    #6b1212 0px,
+    #6b1212 12px,
+    #fbf5e6 12px,
+    #fbf5e6 17px,
+    #c89b2b 17px,
+    #c89b2b 21px,
+    #fbf5e6 21px,
+    #fbf5e6 26px,
+    #113b23 26px,
+    #113b23 38px,
+    #fbf5e6 38px,
+    #fbf5e6 46px
+  );
+  padding: 7px;
+}
+
+/* Renglones suaves dorados sobre papel postal antiguo */
+.postal-paper {
+  background-color: #fbf5e6;
+  background-image:
+    radial-gradient(
+      ellipse at center,
+      rgba(255, 253, 247, 0.5) 0%,
+      rgba(238, 220, 184, 0.45) 100%
+    ),
+    linear-gradient(to bottom, transparent 31px, rgba(168, 124, 34, 0.17) 32px);
+  background-size: 100% 100%, 100% 32px;
+}
